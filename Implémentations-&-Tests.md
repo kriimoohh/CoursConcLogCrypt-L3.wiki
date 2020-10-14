@@ -26,3 +26,40 @@ Une fois ces éléments rassemblés, la méthode gère le chiffrement avec Ciphe
 ### Déchiffrement
 
 IL a exactement le même procédé que le chiffrement sauf que le Cipher cette fois Déchiffre et sort le fichier en clair
+
+## Test
+
+Dans cet exemple on essai de chiffré un fichier simple créé puis de le déchiffrer 
+
+On a l'interface de base 
+![Capture d’écran 1](https://user-images.githubusercontent.com/42696620/95939077-d8653b80-0dca-11eb-8e7f-f0b8ef4d579a.png)
+
+
+Puis on génère la clé de chiffrement et il nous demande ou enregistrer la clé  
+![Capture d’écran 2](https://user-images.githubusercontent.com/42696620/95939084-dac79580-0dca-11eb-9fc3-e15c4286fe94.png)
+
+
+On remarque qu'il indique ou a été enregistré la clé (karim.you) 
+![Capture d’écran 3](https://user-images.githubusercontent.com/42696620/95939094-ddc28600-0dca-11eb-905c-aef0fd2811a2.png)
+
+
+Ensuite on passe au chiffrement, on renseigne le fichier de la clé puis celui a chiffrer  
+![Capture d’écran 4](https://user-images.githubusercontent.com/42696620/95939103-e0bd7680-0dca-11eb-94a7-05059b5304be.png)
+
+
+dans notre cas on crée le fichier directement (fichier.txt)
+![Capture d’écran 5](https://user-images.githubusercontent.com/42696620/95939111-e4e99400-0dca-11eb-8c31-a14e1722a293.png)
+
+un fois ces champs renseigné on lui indique ou enregistrer le chiffré 
+![Capture d’écran 6](https://user-images.githubusercontent.com/42696620/95939141-f0d55600-0dca-11eb-9ae4-d8426ce76967.png)
+
+
+Puis on vérifie le fichier (Encrypted.txt)
+![Capture d’écran 7](https://user-images.githubusercontent.com/42696620/95939151-f632a080-0dca-11eb-9afc-03a81fb3685a.png)
+
+Pour le déchiffrement c'est exactement le même procédé on renseigne les fichiers puis la destination
+![Capture d’écran 8](https://user-images.githubusercontent.com/42696620/95939158-f92d9100-0dca-11eb-9325-fff6109e9a78.png)
+
+Et on vérifie le résultat 
+![Capture d’écran 9](https://user-images.githubusercontent.com/42696620/95939167-fe8adb80-0dca-11eb-835f-2033f3c3543b.png)
+
