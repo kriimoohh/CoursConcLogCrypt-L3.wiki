@@ -9,3 +9,5 @@ Dans le système symétrique, la clé en question permet en même temps de chiff
 Mais il faut noter que le système symétrique n'assure que la confidentialité dans les services de la cryptographie 
 
 Ainsi c'est suivant ces méthodes que nous allons poursuivre la conception de notre logiciel de chiffrement et de déchiffrement 
+
+Pour notre cas, nous partons sur la méthode de chiffrement AES avec une clé de taille 128bits
