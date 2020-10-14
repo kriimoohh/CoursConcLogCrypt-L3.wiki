@@ -1,1 +1,3 @@
 # Conclusion
+Le système symétrique, tout comme le système asymétrique admets des avantages et inconvénients qui finissent par laisser place à des vulnérabilités.
+Mais en alliant ces deux systèmes (Système hybride) on remarque qu'il y'a plus d'efficacité et de services mieux gérés des deux cotés ainsi le système hybride est plus a même d'offrir une pleine complémentarité afin de gérer les seevices liés a la cryptographie  
