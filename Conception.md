@@ -1,8 +1,8 @@
 # Mise en œuvre 
 
-En java, la Conception de logiciel cryptographique se déroule sous 3 axes: 
+En java, la Conception de logiciel cryptographique se déroule sous 3 axes et avec l'aide de providers  
 
-3 Etapes sont remarquable dans chaque axe : Récupération (R), Initialisation (I), Exploitation (E)
+3 Étapes sont remarquables dans chaque axe : Récupération (R), Initialisation (I), Exploitation (E)
 
 ### Génération des clés :
 
